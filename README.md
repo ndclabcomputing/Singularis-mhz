@@ -125,14 +125,6 @@ If you use `SINGULARIS` or its numerical routines in your research, please cite 
   doi       = {10.5281/zenodo.25167308},
   url       = {https://doi.org/10.5281/zenodo.25167308}
 }
-
-@article{Ribeiro2026Singularis,
-  title   = {Chaotic Quantum Metrology and Rate-Induced Tipping in Inspiralling Massive Black Hole Binaries: Implications for the LISA--Taiji--TianQin Network},
-  author  = {Ribeiro, Mauricio A. and Martins, Rafaela R.},
-  journal = {Science China Physics, Mechanics \& Astronomy},
-  year    = {2026},
-  note    = {Software archived on Zenodo: \url{https://doi.org/10.5281/zenodo.25167308}}
-}
 ```
 
 ## License
